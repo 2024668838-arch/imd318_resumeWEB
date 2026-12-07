@@ -1,0 +1,8 @@
+/* Profile Image */
+.profile-img { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 5px solid #c6e7fc; display: block; margin: 0 auto 20px auto; }
+
+/* Skill progress bar */
+.skill-bar { margin: 15px 0; }
+.skill-bar p { margin-bottom: 5px; font-weight: bold; }
+.progress-bar { background: #e0e0e0; border-radius: 10px; overflow: hidden; height: 25px; }
+.progress { background: linear-gradient(135deg, #8b4513, #ffe066); height: 100%; text-align: center; line-height: 25px; color: white; font-weight: bold; transition: width 1s ease; }

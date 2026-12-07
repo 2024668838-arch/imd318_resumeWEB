@@ -1,0 +1,18 @@
+/* Family photo in table */
+.family-photo { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; border: 3px solid #6495ed; display: block; margin: 5px auto; transition: transform 0.3s ease; }
+.family-photo:hover { transform: scale(1.15); box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+
+/* Family highlight */
+.family-highlight { text-align: center; margin: 30px 0; }
+.family-highlight-img { max-width: 100%; width: 450px; height: auto; border-radius: 12px; border: 4px solid #6495ed; box-shadow: 0 6px 12px rgba(0,0,0,0.2); transition: transform 0.3s ease; }
+.family-highlight-img:hover { transform: scale(1.03); }
+
+/* Family Lightbox */
+.family-lightbox { display: none; position: fixed; z-index: 9999; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.9); text-align: center; padding: 20px; box-sizing: border-box; animation: fadeIn 0.3s ease; }
+.family-lightbox.active { display: block; }
+.family-lightbox img { max-width: 90%; max-height: 80vh; margin: 20px auto; display: block; border: 4px solid #ffd700; border-radius: 10px; box-shadow: 0 0 30px rgba(255, 215, 0, 0.5); animation: zoomIn 0.3s ease; }
+.family-lightbox-close { position: absolute; top: 20px; right: 35px; color: white; font-size: 50px; font-weight: bold; cursor: pointer; transition: all 0.3s ease; z-index: 10000; }
+.family-lightbox-close:hover { color: #ffdf00; transform: rotate(90deg); }
+.family-lightbox-caption { color: white; font-style: italic; margin-top: 15px; font-size: 1.1rem; }
+@keyframes zoomIn { from { transform: scale(0.5); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }

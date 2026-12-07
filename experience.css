@@ -1,0 +1,5 @@
+/* Experiences image */
+.experience-image { text-align: center; margin: 30px 0; }
+.exp-img { max-width: 100%; width: 400px; height: auto; border-radius: 8px; border: 3px solid #6495ed; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: transform 0.3s ease; }
+.exp-img:hover { transform: scale(1.05); }
+.img-caption { margin-top: 10px; font-style: italic; color: #4959a6; font-size: 0.9rem; }
